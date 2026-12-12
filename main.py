@@ -15,6 +15,8 @@ named vacuum were cut as stock; the kept line opens with the
 4-star rating, reheats fish at 1 a.m. under a smoke alarm the owner
 calls the dinner bell, puts a 9-kilo dog in charge of security,
 then turns on the heated lap and the $612 vet bill he cried at.
+Revision after the first local check: the review text itself was
+kept, since shortening it cut the security joke that carries it.
 """
 
 import os
